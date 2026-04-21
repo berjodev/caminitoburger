@@ -66,6 +66,19 @@ body {
   overflow: hidden;
 }
 
+.clickable-container {
+  width: 100%;
+  position: relative;
+}
+
+.clickable {
+  position: absolute;
+  width: 150px;
+  top: -30px;
+  right: -25px;
+  transform: rotate(-45deg);
+}
+
 #ws-card {
   border-color: #25d366;
 }
@@ -209,11 +222,8 @@ iframe {
 @media (max-width: 780px) {
   body {
     flex-direction: column;
-  }
-
-  .logo {
-    background-color: #ffffff28;
-    border-radius: 0.2rem;
+      background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), 
+              url('./images/bg.jpg');
   }
 
   .logo::before {
